@@ -6,7 +6,7 @@ Wooooo! 🎉
 2. Target Platform: `Linux`
 3. Tick `Server Build`
 4. Click build and save.
-5. Run file `./Ping.x64_x86 --nographics --batchmode`
+5. Run file `./Build.x64_x86 -batchmode`
 
 🧙🏻‍♂️ Magic now you have a running unity server! 
 
