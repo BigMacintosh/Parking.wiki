@@ -1,5 +1,3 @@
-
-
 # Game
 
 ## Car Variants
@@ -47,6 +45,8 @@ If you press a key a global map appears and hides when you release.
 ## What happens with players who are eliminated
 
 Become police, same model for all players, flashing lights and police paint.
+
+The player continues as police right where they were (no re-spawning).
 
 Aim to cause chaos for the other players.
 
