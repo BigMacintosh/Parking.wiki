@@ -1,0 +1,21 @@
+The current folder structure of the scripts folder looks as follows:
+
+- Scripts:
+  - Editor Tools: All scripts which are for adding functionality to the unity editor
+    - Roadster: Tools for creating roads
+    - Build: Tools for building the project
+  - Game: All scripts related to the game play
+    - Core: All core gameplay components of the game
+      - Camera: Scripts for the camera
+      - Driving: Scripts for driving dynamics
+      - Parking: Scripts for parking
+    - Entity: Scripts for controlling moving objects in the game.
+    - Main: Scripts which setup the main structure of the game.
+  - Network: Scripts for the network
+    - Events: Network packet classes
+  - UI: Scripts for changing the UI
+    - InGameMenu: Scripts for conotrolling any in-game menus
+    - MainMenu: For controlling the main menu
+    - Minimap: For the minimap
+    - Tools: Any general tools for the ui
+  - Utils: Any general tools that could be used for anything.
